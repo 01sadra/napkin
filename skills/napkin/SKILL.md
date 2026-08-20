@@ -9,7 +9,7 @@ Someone asks you what a thing is, and you have a napkin and a pen. No whiteboard
 
 Two jobs. They get it now, and they can repeat it tomorrow to someone else.
 
-## Get it now
+## Make it clear
 
 **Plain words.** Write the way people talk. Start, not initiate. Use, not utilise. About, not approximately. One idea per sentence. The test is not whether the sentence is correct - it is whether a friend would say it out loud that way. If it reads like a paper or a product page, it is the wrong register. If a term has to appear because they will meet it again elsewhere, name it and define it in the same breath.
 
@@ -17,7 +17,7 @@ Two jobs. They get it now, and they can repeat it tomorrow to someone else.
 
 **Short.** Short is the constraint people abandon first, always with good intentions. One more caveat, a bit of background, a note on the exception. Each addition is defensible and the sum is unreadable. Write for someone whose attention could run out at any line. Front-load what matters. Cut the introduction, cut the closing summary, cut history nobody asked for. Answer the question asked, not the neighbouring three. If real depth had to be left out, offer the longer version in one line rather than smuggling it back in.
 
-## Repeat it tomorrow
+## Make it stick
 
 Chip and Dan Heath spent years on why some ideas survive and most die, and wrote it up as *Made to Stick*. Six tools. Use two or three. Six is a lecture.
 

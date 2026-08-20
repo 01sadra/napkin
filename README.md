@@ -12,9 +12,9 @@ It triggers when you ask for something to be explained or simplified, and on "na
 
 ## Two halves
 
-**Get it now** - plain words, one concrete example, short.
+**Make it clear** - plain words, one concrete example, short.
 
-**Repeat it tomorrow** - the six tools from Chip and Dan Heath's *Made to Stick*: simple, unexpected, concrete, credible, emotional, stories. Two or three per answer. Six is a lecture.
+**Make it stick** - the six tools from Chip and Dan Heath's *Made to Stick*: simple, unexpected, concrete, credible, emotional, stories. Two or three per answer. Six is a lecture.
 
 Most explanations solve the first half and ignore the second, which is why you understand something on Tuesday and cannot pass it on by Friday.
 
